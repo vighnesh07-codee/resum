@@ -66,7 +66,7 @@ function App() {
       <main>
         {/* Hero Section */}
         <section
-          id="hero"
+          id="Home"
           className="min-h-screen flex items-center justify-center fade-in"
         >
           <Hero />
