@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "3D Portfolio Website",
+    "description": "React + GSAP + Three.js powered portfolio with animations.",
+    "link": "https://your-portfolio-link.com"
+  },
+  {
+    "id": 2,
+    "title": "Chat App",
+    "description": "MERN stack real-time chat with Socket.IO and JWT authentication.",
+    "link": "https://your-chatapp-link.com"
+  },
+  {
+    "id": 3,
+    "title": "AI Image Generator",
+    "description": "Node.js + OpenAI + Cloudinary project that generates AI images.",
+    "link": "https://your-ai-image-link.com"
+  }
+]
